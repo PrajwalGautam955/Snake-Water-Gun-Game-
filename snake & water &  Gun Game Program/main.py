@@ -8,17 +8,16 @@ def game_win(user, computer):
         return True
     if user == "w" and computer == "s":
         return False
+        
     # Water vs Gun
     if user == "w" and computer == "g":
         return True
-    
     if user == "g" and computer =="w":
         return False
-    
+        
     # Gun vs Snake
     if user == "g" and computer == "s":
         return True
-    
     if user == "s" and computer == "g":
         return False 
     
